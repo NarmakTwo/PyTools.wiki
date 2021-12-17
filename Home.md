@@ -1,1 +1,3 @@
-Welcome to the PyTools wiki!
+# Welcome to the PyTools wiki!
+
+### Here is the table of contents
