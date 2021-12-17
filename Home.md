@@ -1,4 +1,4 @@
 # Welcome to the PyTools wiki!
 
-### Here is the table of contents
+### Table of Contents
 * **[tools.file](https://github.com/NarmakTwo/PyTools/wiki/Tools.file)**
