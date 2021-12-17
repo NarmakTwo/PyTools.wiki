@@ -1,5 +1,3 @@
-# Tools.file
-
 ## scan()
 Usage: `scan('filename.txt', 'worD To SCAN FoR')`
 
