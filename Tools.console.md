@@ -22,4 +22,5 @@ Explains itself
 It also explains itself
 ## wue()
 WUE stands for Wait Until Enter
+
 Usage: `wue('press enter to continue')`
